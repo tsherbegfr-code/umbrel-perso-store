@@ -1,0 +1,50 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: perso-printportal_web_1
+      APP_PORT: 8080
+      # le portail a sa propre connexion (utilisateurs, mots de passe) :
+      # on désactive la connexion Umbrel devant l'app
+      PROXY_AUTH_ADD: "false"
+
+  web:
+    # À remplacer par ton image publiée (voir README)
+    image: ghcr.io/tsherbegfr-code/printportal:1.0.0
+    restart: on-failure
+    stop_grace_period: 1m
+    depends_on:
+      - cups
+    environment:
+      PRINTER: Canon_MB2150
+      ADMIN_USER: admin
+      DEFAULT_PW: bruyez
+      HTTPS: "0"
+      DATA_DIR: /data
+      CUPS_SERVER: cups:631
+    volumes:
+      - ${APP_DATA_DIR}/data/portal:/data
+
+  cups:
+    image: olbat/cupsd:latest
+    restart: on-failure
+    ports:
+      - "631:631"
+    environment:
+      CUPSADMIN: admin
+      CUPSPASSWORD: ChangeMoi!   # à changer
+      TZ: Europe/Paris
+    volumes:
+      # volumes nommés : Docker les remplit avec la config par défaut de l'image au 1er démarrage
+      - cups_config:/etc/cups
+      - cups_spool:/var/spool/cups
+      - cups_logs:/var/log/cups
+    # Imprimante branchée en USB sur l'Umbrel : décommente
+    # devices:
+    #   - /dev/bus/usb:/dev/bus/usb
+
+volumes:
+  cups_config:
+  cups_spool:
+  cups_logs:

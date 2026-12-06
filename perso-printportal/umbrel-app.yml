@@ -1,0 +1,29 @@
+manifestVersion: 1
+id: perso-printportal
+category: files
+name: PrintPortal
+version: "1.0.0"
+tagline: Portail web d'impression pour ton imprimante Canon
+description: >-
+  Portail d'impression web pour une Canon MAXIFY MB2150 via CUPS.
+  Connexion par utilisateur, aperçu avant impression, quota journalier,
+  historique, et conversion automatique des documents Word, Excel,
+  PowerPoint, OpenDocument et des images en PDF.
+
+
+  CUPS est inclus dans l'app : son interface d'administration est sur le
+  port 631 de ton Umbrel (https://umbrel.local:631) pour ajouter l'imprimante
+  sous le nom Canon_MB2150.
+developer: Moi
+website: ""
+dependencies: []
+repo: ""
+support: ""
+port: 8080
+gallery: []
+path: ""
+defaultUsername: "admin"
+defaultPassword: "bruyez"
+releaseNotes: ""
+submitter: Moi
+submission: ""

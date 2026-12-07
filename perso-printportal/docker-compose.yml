@@ -10,8 +10,8 @@ services:
       PROXY_AUTH_ADD: "false"
 
   web:
-    # À remplacer par ton image publiée (voir README)
-    image: ghcr.io/tsherbegfr-code/printportal:1.0.0
+    # À remplacer par ton pseudo GitHub (en minuscules)
+    image: ghcr.io/tsherbegfr-code/printportal:1.1.0
     restart: on-failure
     stop_grace_period: 1m
     depends_on:
@@ -23,8 +23,11 @@ services:
       HTTPS: "0"
       DATA_DIR: /data
       CUPS_SERVER: cups:631
+      # socket partagé avec CUPS : permet d'ajouter des imprimantes depuis le portail
+      CUPS_ADMIN_SERVER: /run/cups/cups.sock
     volumes:
       - ${APP_DATA_DIR}/data/portal:/data
+      - cups_run:/run/cups
 
   cups:
     image: olbat/cupsd:latest
@@ -40,6 +43,7 @@ services:
       - cups_config:/etc/cups
       - cups_spool:/var/spool/cups
       - cups_logs:/var/log/cups
+      - cups_run:/run/cups
     # Imprimante branchée en USB sur l'Umbrel : décommente
     # devices:
     #   - /dev/bus/usb:/dev/bus/usb
@@ -48,3 +52,4 @@ volumes:
   cups_config:
   cups_spool:
   cups_logs:
+  cups_run:

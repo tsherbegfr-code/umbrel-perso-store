@@ -11,7 +11,7 @@ services:
 
   web:
     # À remplacer par ton pseudo GitHub (en minuscules)
-    image: ghcr.io/tsherbegfr-code/printportal:1.1.1
+    image: ghcr.io/tsherbegfr-code/printportal:1.1.2
     restart: on-failure
     stop_grace_period: 1m
     depends_on:

@@ -2,9 +2,9 @@ manifestVersion: 1
 id: perso-printportal
 category: files
 name: PrintPortal
-version: "1.1.0"
+version: "1.1.1"
 tagline: Portail web d'impression pour ton imprimante Canon
-icon: https://raw.githubusercontent.com/tsherbegfr-code/umbrel-perso-store/main/perso-printportal/icon.png
+icon: https://raw.githubusercontent.com/tsherbegfr-code/umbrel-perso-store/main/perso-printportal/icon.png?v=2
 description: >-
   Portail d'impression web pour une imprimante réseau via CUPS.
   Connexion par utilisateur, aperçu avant impression, quota journalier,

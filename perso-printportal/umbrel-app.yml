@@ -4,7 +4,7 @@ category: files
 name: PrintPortal
 version: "1.1.0"
 tagline: Portail web d'impression pour ton imprimante Canon
-icon: https://raw.githubusercontent.com/VOTRE_PSEUDO/umbrel-perso-store/main/perso-printportal/icon.png
+icon: https://raw.githubusercontent.com/tsherbegfr-code/umbrel-perso-store/main/perso-printportal/icon.png
 description: >-
   Portail d'impression web pour une imprimante réseau via CUPS.
   Connexion par utilisateur, aperçu avant impression, quota journalier,
@@ -26,6 +26,6 @@ defaultUsername: "admin"
 defaultPassword: "bruyez"
 releaseNotes: >-
   Nouveau menu Imprimantes : ajout d'une imprimante avec un nom et son
-  adresse IP, choix de l'imprimante active, suppression. Nouvelle icône.
+  adresse IP, choix de l'imprimante active, suppression. Nouvelle icône, intégrée aussi au portail (logo, favicon).
 submitter: Moi
 submission: ""

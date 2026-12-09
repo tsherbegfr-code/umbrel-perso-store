@@ -2,6 +2,7 @@ manifestVersion: 1
 id: perso-pterodactyl
 category: developer
 name: Pterodactyl
+icon: https://raw.githubusercontent.com/tsherbegfr-code/umbrel-perso-store/main/perso-pterodactyl/icon.png
 version: "1.11.10"
 tagline: Panel de gestion de serveurs de jeux (Minecraft, etc.)
 description: >-

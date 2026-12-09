@@ -57,7 +57,7 @@ services:
     restart: on-failure
     tty: true
     ports:
-      - "8080:8080"
+      - "8081:8081"
       - "2022:2022"
     environment:
       TZ: Europe/Paris

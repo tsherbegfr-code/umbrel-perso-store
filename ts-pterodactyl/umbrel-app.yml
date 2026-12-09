@@ -1,0 +1,23 @@
+manifestVersion: 1
+id: ts-pterodactyl
+category: developer
+name: Pterodactyl
+version: "1.11.10"
+tagline: Panel de gestion de serveurs de jeux (Minecraft, etc.)
+description: >-
+  Pterodactyl est un panel open source pour créer et gérer des serveurs de jeux
+  dans des conteneurs Docker. Cette app embarque le panel, MariaDB, Redis et
+  Wings (le démon qui lance les serveurs) sur ton Umbrel.
+developer: Pterodactyl
+website: https://pterodactyl.io
+dependencies: []
+repo: https://github.com/pterodactyl/panel
+support: https://github.com/pterodactyl/panel/issues
+port: 8480
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+releaseNotes: ""
+submitter: TS
+submission: ""
